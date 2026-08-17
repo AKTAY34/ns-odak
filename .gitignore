@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Android
+mobile-android/.gradle/
+mobile-android/local.properties
+mobile-android/*.iml
+mobile-android/.idea/
+
+# OS
+.DS_Store
